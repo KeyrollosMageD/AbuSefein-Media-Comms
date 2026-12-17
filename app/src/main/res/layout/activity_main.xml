@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/screen_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="12dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:layout_marginTop="2dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/header_art"
+                android:scaleType="centerCrop"
+                android:contentDescription="القديس مارجرجس والعذراء مريم والطفل يسوع" />
+
+            <TextView
+                android:id="@+id/btnSettings"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_gravity="top|end"
+                android:gravity="center"
+                android:text="⚙"
+                android:textColor="#FFD85A"
+                android:textSize="30sp"
+                android:background="@drawable/round_transparent_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="الإعدادات" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/title_panel"
+            android:padding="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="✥"
+                android:textColor="#FFD45A"
+                android:textSize="25sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="تواصل خدمة\nأبو سيفين للميديا"
+                android:textColor="#FFD45A"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:lineSpacingExtra="-2dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="بكنيسة السيدة العذراء مريم بالمطرية"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/status_panel"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="🟢 جاهز — بانتظار الشبكة المحلية"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMic"
+            android:layout_width="190dp"
+            android:layout_height="190dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/mic_button"
+            android:stateListAnimator="@null"
+            android:gravity="center"
+            android:text="🎙"
+            android:textColor="#FFD45A"
+            android:textSize="62sp"
+            android:textAllCaps="false"
+            android:padding="0dp"
+            android:contentDescription="اضغط للتحدث" />
+
+        <TextView
+            android:id="@+id/tvHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:text="اضغط للتحدث\nكل الفريق يسمع بعضه"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="5">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnMembers"
+                style="@style/BottomControlButton"
+                android:layout_weight="1"
+                android:text="👥\nالأعضاء" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnMuteSpeaker"
+                style="@style/BottomControlButton"
+                android:layout_weight="1"
+                android:text="🔊\nكتم الصوت" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnVolume"
+                style="@style/BottomControlButton"
+                android:layout_weight="1"
+                android:text="🔊\nمستوى الصوت" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnAudioOutput"
+                style="@style/BottomControlButton"
+                android:layout_weight="1"
+                android:text="🎧\nمخرج الصوت" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnExit"
+                style="@style/BottomControlButton"
+                android:layout_weight="1"
+                android:text="↪\nمغادرة الغرفة" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:text="✦━━━━━━━━ ✝ ━━━━━━━━✦"
+            android:textColor="#E8B63C"
+            android:textSize="18sp" />
+    </LinearLayout>
+</ScrollView>
